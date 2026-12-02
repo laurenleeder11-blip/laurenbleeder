@@ -12,22 +12,22 @@ contact_note: >
   You may also email me at
   <a href="mailto:lleeder1@student.gsu.edu">lleeder1@student.gsu.edu</a>.
 description: >
-  PhD student in Sociology at Georgia State University studying reproductive governance,
-  spatial inequality, and public sociology.
+  Lauren B. Leeder is a PhD student in Sociology at Georgia State University and a Research Associate
+  in the iCORD Lab, studying reproductive governance, spatial inequality, and disability, housing,
+  and health. She teaches SOCI 1101: Introduction to Sociology (Fall 2026, Spring 2027).
 # the ">" symbol means to ignore newlines until "footer_text:"  
 # A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: sociology, reproductive governance, spatial inequality, public sociology, teaching, Georgia State University # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: 📚 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: "https://www.laurenbleeder.com" # the base hostname & protocol for your site
 baseurl: "" # the subpath of your site, e.g. /blog/. Leave blank for root
-last_updated: false # set to true if you want to display last updated in the footer
+last_updated: true # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
@@ -105,7 +105,7 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-posts_in_search: true
+posts_in_search: false
 bib_search: true
 
 # Dimensions
@@ -142,8 +142,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Lauren B. Leeder # blog_name will be displayed in your blog page
+blog_description: Notes on sociology, research, and teaching
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -362,8 +362,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Leeder]
+  first_name: [Lauren, L., Lauren B., L. B.]
 
   style: apa
   locale: en

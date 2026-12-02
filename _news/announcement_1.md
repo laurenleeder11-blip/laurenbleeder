@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-08-24 09:00:00-0400
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Teaching **SOCI 1101: Introduction to Sociology** at Georgia State University as instructor of record in **Fall 2026** and **Spring 2027**. [Visit my teaching page](/teaching/).

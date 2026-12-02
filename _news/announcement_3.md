@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-03-15 09:00:00-0400
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Finalist in Georgia State University's **Three Minute Thesis (3MT)** competition with "Abortion as a Lens on Health Governance."
