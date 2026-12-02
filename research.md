@@ -81,6 +81,19 @@ A study of how community integration relates to mental and overall health among 
 </blockquote>
 <script async src="https://www.instagram.com/embed.js"></script>
 
+## Highlights from LinkedIn
+
+<div class="row">
+{% for post in site.data.linkedin %}
+  <div class="col-md-6 mb-4">
+    <p><strong>{{ post.title }}</strong></p>
+    <iframe src="https://www.linkedin.com/embed/feed/update/{{ post.urn }}?collapsed=1" height="{{ post.height | default: 627 }}" width="100%" style="max-width: 504px; border: 0;" loading="lazy" allowfullscreen title="LinkedIn post: {{ post.title | escape }}"></iframe>
+  </div>
+{% endfor %}
+</div>
+
+## All presentations
+
 - **Second Place, Oral Presentation.** "Disabled Adults in the U.S.: Community Integration and Health Outcomes Under Social Determinants of Health." With Iris (Jingyun) Pi and iCORD Lab co-authors. Georgia State University Graduate Conference, November 2026.
 - **Panelist.** "Reproductive Governance from a Comparative Perspective: China and the United States." With Iris (Jingyun) Pi, Zohana Afrin, and Jun Yang. Georgia Sociological Association, October 2026.
 - "Mapping Misinformation: Crisis Pregnancy Centers and Unequal Reproductive Healthcare Access Across Georgia." Atlanta Studies Symposium, May 2026.
