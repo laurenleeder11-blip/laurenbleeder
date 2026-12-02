@@ -1,0 +1,21 @@
+# Photos shown in the gallery on the research page, in this order.
+# To add a photo: upload it to assets/img/photos/ and add an entry here.
+# "focus" controls which part of a tall photo stays in view when it is cropped to fit (top, center, bottom).
+- file: 3mt-final-1.jpg
+  caption: "Three Minute Thesis (3MT) Final Round, Georgia State University, 2026"
+- file: 3mt-final-3.jpg
+  caption: "Three Minute Thesis (3MT) Final Round, Georgia State University, 2026"
+- file: 3mt-final-2.jpg
+  caption: "Three Minute Thesis (3MT) Final Round, Georgia State University, 2026"
+- file: talk-post-dobbs-2026.jpg
+  caption: "Presenting \"Abortion as a Lens on Health Governance in the Post-Dobbs United States,\" April 2026"
+  focus: top
+- file: poster-health-governance-1.jpg
+  caption: "Poster: \"Understanding Health Governance Through Abortion\""
+- file: poster-health-governance-2.jpg
+  caption: "Poster: \"Understanding Health Governance Through Abortion\""
+  focus: center
+- file: talk-health-governance-1.jpg
+  caption: "Presenting research on health governance"
+- file: talk-health-governance-2.jpg
+  caption: "Presenting research on abortion and health governance"
