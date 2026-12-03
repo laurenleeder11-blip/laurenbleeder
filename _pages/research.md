@@ -48,7 +48,7 @@ Building on these projects, I plan to study reproductive governance across spati
 Using IPUMS microdata and an original state-level database of veterans' resources, our team found that disabled veterans face higher risks of poor housing conditions than either nondisabled veterans or disabled nonveterans, and that existing resources do not close that gap.
 
 - Article: [_Cityscape_ 28(1), 2026](https://www.huduser.gov/portal/periodicals/cityscape/vol28num1/article1.html)
-- News coverage: [Lab uncovers housing risks facing disabled veterans](https://medicalxpress.com/news/2026-08-lab-uncovers-housing-disabled-veterans.html)
+- News coverage: [Graduate Researchers in Georgia State's iCORD Lab Uncover Housing Risks Facing Disabled Veterans](https://news.gsu.edu/2026/08/24/graduate-researchers-in-georgia-states-icord-lab-uncover-housing-risks-facing-disabled-veterans/) (Georgia State University News)
 
 ### Disability and housing as a social determinant of health
 

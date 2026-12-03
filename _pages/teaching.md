@@ -12,18 +12,25 @@ syllabi:
   - title: "Introduction to Sociology (SOCI 1101)"
     note: "Georgia State University, Fall 2026 and Spring 2027 (instructor of record)"
     file: intro-sociology-syllabus.pdf
-  - title: "Specialty course syllabus"
-    note: "Course title to come"
+  - title: "Specialty course: Sociology of Reproduction"
+    note: "Proposed upper-division course (in development)"
     file: specialty-syllabus.pdf
 lectures:
-  - title: "Systemic Racism"
+  - title: "What Makes Systemic Racism Systemic? (Bonilla-Silva)"
+    note: "SOCI 1101 lecture with think-pair-share and discussion check-ins"
     file: lecture-systemic-racism.pdf
   - title: "Applied and Public Sociology"
-    file: lecture-applied-sociology.pdf
+    note: "SOCI 1101 lecture with a guest segment on the iCORD Lab veterans housing study"
+    request: true
+  - title: "The Power of the People: Social Movements and the Atlanta Student Movement"
+    note: "SOCI 1101 lecture paired with a documentary screening"
+    request: true
 assignments:
-  - title: "Atlanta Student Movement: Documentary and Worksheet"
+  - title: "Atlanta Student Movement: Documentary Worksheet"
+    note: "Students apply Wade's four steps of how social movements happen to the 1960 Atlanta Student Movement"
     file: assignment-atlanta-student-movement.pdf
-  - title: "Applied Sociology Activity"
+  - title: "Applied Sociology Activity: Turn a Finding into a White Paper"
+    note: "Small groups translate a research finding into a mini white paper for a real Atlanta audience"
     file: assignment-applied-sociology.pdf
   - title: "Create Your Own Economy Activity"
     file: assignment-create-your-own-economy.pdf
@@ -74,7 +81,8 @@ Read my full [teaching philosophy](/teaching/philosophy/).
   {% assign path = base | append: item.file %}
   {% assign found = site.static_files | where: "path", path | first %}
   <li>
-    {% if found %}<a href="{{ path | relative_url }}" target="_blank"><strong>{{ item.title }}</strong></a>{% else %}<strong>{{ item.title }}</strong> <em>(coming soon)</em>{% endif %}
+    {% if found %}<a href="{{ path | relative_url }}" target="_blank"><strong>{{ item.title }}</strong></a>{% elsif item.request %}<strong>{{ item.title }}</strong> <em>(slides available <a href="mailto:lleeder1@gsu.edu?subject=Lecture%20slides%20request">upon request</a>)</em>{% else %}<strong>{{ item.title }}</strong> <em>(coming soon)</em>{% endif %}
+    {% if item.note %}<br><small>{{ item.note }}</small>{% endif %}
   </li>
 {% endfor %}
 </ul>
@@ -86,7 +94,8 @@ Read my full [teaching philosophy](/teaching/philosophy/).
   {% assign path = base | append: item.file %}
   {% assign found = site.static_files | where: "path", path | first %}
   <li>
-    {% if found %}<a href="{{ path | relative_url }}" target="_blank"><strong>{{ item.title }}</strong></a>{% else %}<strong>{{ item.title }}</strong> <em>(coming soon)</em>{% endif %}
+    {% if found %}<a href="{{ path | relative_url }}" target="_blank"><strong>{{ item.title }}</strong></a>{% elsif item.request %}<strong>{{ item.title }}</strong> <em>(slides available <a href="mailto:lleeder1@gsu.edu?subject=Lecture%20slides%20request">upon request</a>)</em>{% else %}<strong>{{ item.title }}</strong> <em>(coming soon)</em>{% endif %}
+    {% if item.note %}<br><small>{{ item.note }}</small>{% endif %}
   </li>
 {% endfor %}
 </ul>
