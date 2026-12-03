@@ -56,7 +56,7 @@ Using IPUMS microdata and an original state-level database of veterans' resource
 
 ### Community integration and health among disabled adults
 
-A study of how community integration relates to mental and overall health among disabled adults, co-led with Iris (Jingyun) Pi. Our presentation of this work won **second place for oral presentations** at the Georgia State University Graduate Conference (November 2026). _(Manuscript in progress)_
+A study of how community integration relates to mental and overall health among disabled adults, co-led with Iris (Jingyun) Pi. Our presentation of this work won **second place for oral presentations** at the Georgia State University Graduate Conference (November 2026; [Georgia State announcement](https://gsu.meritpages.com/stories/Lauren-Leeder-Wins-Second-Place-at-Georgia-State-University-s-Graduate-Conference/204451013)). _(Manuscript in progress)_
 
 ### Earlier work on disability and housing
 
@@ -94,7 +94,7 @@ A study of how community integration relates to mental and overall health among 
 
 ## All presentations
 
-- **Second Place, Oral Presentation.** "Disabled Adults in the U.S.: Community Integration and Health Outcomes Under Social Determinants of Health." With Iris (Jingyun) Pi and iCORD Lab co-authors. Georgia State University Graduate Conference, November 2026.
+- **Second Place, Oral Presentation.** "Disabled Adults in the U.S.: Community Integration and Health Outcomes Under Social Determinants of Health." With Iris (Jingyun) Pi and iCORD Lab co-authors. Georgia State University Graduate Conference, November 2026. [Georgia State announcement](https://gsu.meritpages.com/stories/Lauren-Leeder-Wins-Second-Place-at-Georgia-State-University-s-Graduate-Conference/204451013)
 - **Panelist.** "Reproductive Governance from a Comparative Perspective: China and the United States." With Iris (Jingyun) Pi, Zohana Afrin, and Jun Yang. Georgia Sociological Association, October 2026.
 - "Mapping Misinformation: Crisis Pregnancy Centers and Unequal Reproductive Healthcare Access Across Georgia." Atlanta Studies Symposium, May 2026.
 - "Working Side By Side with Side By Side, Atlanta's Brain Injury Clubhouse." With iCORD Lab co-authors. GSU Sociology Conference, April 2026.
