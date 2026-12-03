@@ -6,7 +6,7 @@ description: Teaching philosophy, syllabi, and sample course materials.
 nav: true
 nav_order: 4
 
-# Each item links to a PDF in assets/pdf/teaching/. Until you upload a file with
+# Each item links to a PDF in assets/pdf/. Until you upload a file with
 # that exact name, the item shows "(coming soon)" instead of a broken link.
 syllabi:
   - title: "Introduction to Sociology (SOCI 1101)"
@@ -59,7 +59,7 @@ I am the instructor of record for **SOCI 1101: Introduction to Sociology** at Ge
 
 Read my full [teaching philosophy](/teaching/philosophy/).
 
-{% assign base = "/assets/pdf/teaching/" %}
+{% assign base = "/assets/pdf/" %}
 
 ## Syllabi
 
