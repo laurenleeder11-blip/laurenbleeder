@@ -21,17 +21,25 @@ nav_order: 2
 
 ## Reproductive Governance
 
-### Dissertation research
-
-My three-article dissertation examines reproductive governance across spatial, transnational, and digital scales. The first article maps the national distribution of crisis pregnancy centers (CPCs) relative to abortion providers. The second traces the transnational organizational infrastructure of pronatalist networks across Europe, Africa, and Latin America. The third audits how AI chatbots respond to reproductive health questions. Together, these studies build the _Abortion Governance Dataset_, a multi-source dataset of reproductive health institutions. _(In development)_
-
-### Mapping reproductive governance: Georgia and Molise, Italy
-
-This comparative spatial study extends Gannon and Pullan's typology of regional abortion policy ("sanctuaries, islands, and deserts") to ask how institutions are arranged _inside_ abortion deserts. It pairs a quantitative spatial model of Georgia counties with a case study of Molise, Italy, comparing the locations of abortion providers, anti-abortion organizations (CPCs in Georgia and _Centri di Aiuto alla Vita_ in Italy), and general reproductive health care. Earlier work from this project, presented at the 2026 Atlanta Studies Symposium, found that Georgia's CPCs are spread across the state while abortion facilities cluster in a few metro areas, and that nearly all CPCs are in counties with below-average OB-GYN density. _(In progress)_
-
 ### Pronatalist Political Economy (MA thesis)
 
-My MA thesis developed the _Pronatalist Political Economy_ framework, drawing on Gramsci, Mies, Foucault, Althusser, and Dorothy Roberts. It treats CPCs as ideological infrastructure within a layered system of reproductive governance, and introduces a state-level CPC-to-clinic ratio that varies from under 1:1 to more than 40:1 across U.S. states. I am developing this work into a journal article. _(Manuscript in preparation)_
+My MA thesis, **"Abortion as a Lens on Health Governance in the Post-Dobbs United States,"** develops an original theoretical framework, **Pronatalist Political Economy (PPE)**. PPE explains how three interlocking mechanisms work together as one system of abortion governance and produce unequal outcomes across states:
+
+- **Legal restrictions:** state abortion and telehealth laws
+- **Ideological infrastructure:** crisis pregnancy centers, which are overwhelmingly Christian organizations offering pseudo-medical services
+- **Structural conditions:** clinic geography, insurance, and poverty
+
+Drawing on Gramsci, Althusser, Foucault, Mies, Dorothy Roberts, and reproductive justice scholarship, the framework treats crisis pregnancy centers as ideological infrastructure that governs at a distance from the state. To test it, I built the **Abortion Governance Dataset**, an original dataset of 31 variables across all 50 states and Washington, D.C. The dataset introduces a ratio of crisis pregnancy centers to abortion clinics, which ranges from roughly 0.15 to 1 in some states to about 45 to 1 in others. I presented this work as a finalist in Georgia State's 2026 Three Minute Thesis competition, and I am developing it into a journal article.
+
+**[Read more about the framework, data, and findings →](/research/pronatalist-political-economy/)**
+
+### Current project: Mapping reproductive governance in Georgia and Molise, Italy
+
+My current project extends Gannon and Pullan's typology of regional abortion policy ("sanctuaries, islands, and deserts") to ask how institutions are arranged _inside_ abortion deserts. It pairs a quantitative spatial model of Georgia counties with a case study of Molise, Italy, comparing the locations of abortion providers, anti-abortion organizations (crisis pregnancy centers in Georgia and _Centri di Aiuto alla Vita_ in Italy), and general reproductive health care. Earlier work, presented at the 2026 Atlanta Studies Symposium, found that Georgia's crisis pregnancy centers are spread across the state while abortion facilities cluster in a few metro areas, and that nearly all crisis pregnancy centers are in counties with below-average OB-GYN density. _(In progress)_
+
+### Future directions
+
+Building on these projects, I plan to study reproductive governance across spatial, transnational, and digital scales, including the international networks that link anti-abortion organizations across countries.
 
 ## Disability, Housing, and Health (iCORD Lab)
 
@@ -57,6 +65,35 @@ A study of how community integration relates to mental and overall health among 
 
 ## Presentations
 
+<div class="row">
+{% for photo in site.data.photos %}
+  <div class="col-sm-6 col-md-4 mb-4">
+    <a href="{{ '/assets/img/photos/' | append: photo.file | relative_url }}" target="_blank">
+      <img src="{{ '/assets/img/photos/' | append: photo.file | relative_url }}" alt="{{ photo.caption | escape }}" loading="lazy" class="img-fluid rounded z-depth-1" style="width: 100%; height: 240px; object-fit: cover; object-position: center {% if photo.focus == 'center' %}50%{% elsif photo.focus == 'bottom' %}85%{% else %}20%{% endif %};">
+    </a>
+    <div class="caption">{{ photo.caption }}</div>
+  </div>
+{% endfor %}
+</div>
+
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Df-K2e0l9vS/" data-instgrm-version="14" style="max-width: 540px; width: 100%; margin: 1rem auto;">
+  <a href="https://www.instagram.com/p/Df-K2e0l9vS/" target="_blank">View this post from Georgia State University on Instagram</a>
+</blockquote>
+<script async src="https://www.instagram.com/embed.js"></script>
+
+## Highlights from LinkedIn
+
+<div class="row">
+{% for post in site.data.linkedin %}
+  <div class="col-md-6 mb-4">
+    <p><strong>{{ post.title }}</strong></p>
+    <iframe src="https://www.linkedin.com/embed/feed/update/{{ post.urn }}?collapsed=1" height="{{ post.height | default: 627 }}" width="100%" style="max-width: 504px; border: 0;" loading="lazy" allowfullscreen title="LinkedIn post: {{ post.title | escape }}"></iframe>
+  </div>
+{% endfor %}
+</div>
+
+## All presentations
+
 - **Second Place, Oral Presentation.** "Disabled Adults in the U.S.: Community Integration and Health Outcomes Under Social Determinants of Health." With Iris (Jingyun) Pi and iCORD Lab co-authors. Georgia State University Graduate Conference, November 2026.
 - **Panelist.** "Reproductive Governance from a Comparative Perspective: China and the United States." With Iris (Jingyun) Pi, Zohana Afrin, and Jun Yang. Georgia Sociological Association, October 2026.
 - "Mapping Misinformation: Crisis Pregnancy Centers and Unequal Reproductive Healthcare Access Across Georgia." Atlanta Studies Symposium, May 2026.
@@ -71,8 +108,3 @@ A study of how community integration relates to mental and overall health among 
 - "Abortion: Examining Birth Control Usage Nationally." Center for Neighborhood and Community Conference, Georgia State University, May 2023.
 
 For the full list with all co-authors, download my [CV](/assets/pdf/Leeder_CV.pdf).
-
-{% comment %}
-To add a photo (for example, from 3MT): upload it to assets/img/ (for example, 3mt.jpg), then move it above this comment block in this format, wrapped in curly-brace-percent tags:
-include figure.liquid loading="eager" path="assets/img/3mt.jpg" class="img-fluid rounded z-depth-1"
-{% endcomment %}
