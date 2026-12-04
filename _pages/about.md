@@ -46,3 +46,11 @@ Along with my research and scholarly work, I am the instructor of record for **S
   </div>
 </div>
 <div class="caption">Left: M.A. in Sociology, Georgia State University, 2026. Right: Three Minute Thesis Final Round, 2026.</div>
+
+<style>
+  /* Capitalize the theme's "news" and "selected publications" headings on this page */
+  h2 a[href="/news/"],
+  h2 a[href="/publications/"] {
+    text-transform: capitalize;
+  }
+</style>
