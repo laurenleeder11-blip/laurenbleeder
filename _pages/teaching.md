@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Teaching philosophy, syllabi, and sample course materials.
 nav: true
 nav_order: 4
@@ -27,13 +27,11 @@ lectures:
     request: true
 assignments:
   - title: "Atlanta Student Movement: Documentary Worksheet"
-    note: "Students apply Wade's four steps of how social movements happen to the 1960 Atlanta Student Movement"
+    note: "Students apply Lisa Wade's four steps of how social movements happen to the 1960 Atlanta Student Movement"
     file: assignment-atlanta-student-movement.pdf
   - title: "Applied Sociology Activity: Turn a Finding into a White Paper"
     note: "Small groups translate a research finding into a mini white paper for a real Atlanta audience"
     file: assignment-applied-sociology.pdf
-  - title: "Create Your Own Economy Activity"
-    file: assignment-create-your-own-economy.pdf
 ---
 
 I am the instructor of record for **SOCI 1101: Introduction to Sociology** at Georgia State University in **Fall 2026** and **Spring 2027**, with about 48 students in each class. My courses center on active learning, local Atlanta cases, and assignments that build on one another across the semester.
@@ -44,6 +42,8 @@ I am the instructor of record for **SOCI 1101: Introduction to Sociology** at Ge
 - SOCI 1101: Introduction to Sociology (Fall 2026; Spring 2027)
 
 **Graduate Teaching Assistant**, Georgia State University
+- SOCI 8000: Proseminar, Dr. Katie Acosta (Fall 2026)
+- SOCI 8342: Qualitative Methods in Sociology, Dr. Katie Acosta (Fall 2026)
 - SOCI 3010: Social Statistics, Dr. Tomeka Davis (Fall 2025; Spring 2026)
 - SOCI 3201: Wealth, Power, and Inequality, Dr. Tomeka Davis (Fall 2025; Spring 2026)
 - SOCI 4310/AAS 4000: Issues in the African American Community (online), Dr. Tomeka Davis (Fall 2025)

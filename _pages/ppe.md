@@ -70,7 +70,7 @@ The AGD also introduces a new measure: the **ratio of crisis pregnancy centers t
 
 ## Thesis details
 
-**"Abortion as a Lens on Health Governance in the Post-Dobbs United States."** M.A. thesis, Department of Sociology, Georgia State University, 2026.
+**"Abortion as a Lens on Health Governance in the Post-Dobbs United States."** M.A. thesis, Department of Sociology, Georgia State University. Defended April 14, 2026, with no revisions.
 Committee: Dr. Daniel Pasciuti (chair), Dr. Sarah Friedman, and Dr. Wendy Simonds.
 
 **Presentations of this work:** Three Minute Thesis Final Round (2026); GSU Graduate Conference for Research, Scholarship, and Creativity, poster (2026); Georgia Sociological Association (2025); Atlanta Studies Symposium (2026).

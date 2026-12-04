@@ -1,8 +1,10 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: PhD Student in Sociology · <a href='https://sociology.gsu.edu/'>Georgia State University</a> · iCORD Lab
+subtitle: >
+  PhD Student in Sociology · <a href='https://sociology.gsu.edu/'>Georgia State University</a> · iCORD Lab<br>
+  <small>Pronouns: they/them/theirs; she/her/hers</small>
 
 profile:
   align: right
@@ -27,13 +29,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD student in Sociology at Georgia State University, where I also earned my MA in 2026. I am a Research Associate in the iCORD Lab (Interdisciplinary Community Research on Disability), a collaboration between Georgia State and the Shepherd Center, and I am pursuing GSU's graduate certificate in Computational Social Science.
+I am a PhD student in Sociology at Georgia State University, where I earned my M.A. in 2026. Additionally, I am a Research Associate in the iCORD Lab (Interdisciplinary Community Research on Disability), a collaboration between Georgia State and the Shepherd Center, and I am pursuing GSU's graduate certificate in Computational Social Science.
 
-My research brings feminist political economy into conversation with spatial analysis to study **reproductive governance**: how states, markets, and private organizations shape access to reproductive care, and how those arrangements produce inequality across places and scales. My MA thesis developed a _Pronatalist Political Economy_ framework that treats crisis pregnancy centers as ideological infrastructure within a layered system of governance; I presented this work as a finalist in Georgia State's 2026 Three Minute Thesis competition. I am currently extending this work through a comparative spatial study of reproductive health institutions in Georgia and Molise, Italy.
+My research brings feminist political economy into conversation with spatial analysis and computational social science methods to study **reproductive governance**: how states, markets, and private organizations shape access to reproductive care, and how those arrangements produce inequality across places and scales. My M.A. thesis developed a _[Pronatalist Political Economy](/research/pronatalist-political-economy/)_ framework that operationalizes religious, anti-abortion crisis pregnancy centers as ideological infrastructure within a layered system of governance, in which abortion provision is shaped by legal restrictions and by the presence or absence of abortion clinics and crisis pregnancy centers. I presented this work as a finalist in Georgia State's 2026 Three Minute Thesis competition. Currently, I am extending this work through a comparative spatial study of reproductive health institutions in Georgia and Molise, Italy, for my PhD portfolio.
 
 Through the iCORD Lab, I also conduct research on **disability, housing, and health**. In 2026 I co-authored articles in _Cityscape_ (HUD) on poor housing conditions among disabled veterans and in the _Journal of Public Health Research_ on housing as a social determinant of health. In November 2026, my co-author Iris (Jingyun) Pi and I won **second place for oral presentations** at the Georgia State University Graduate Conference for our study of community integration and health among disabled adults.
 
-I am the instructor of record for **SOCI 1101: Introduction to Sociology** at Georgia State in **Fall 2026 and Spring 2027**, after serving as a teaching assistant for seven sociology courses. My classes center on active learning and on real-world cases, especially from right here in Atlanta, so that students can apply sociological concepts to the institutions that shape their own lives. Visit my [teaching](/teaching/) page for my teaching philosophy, syllabi, and sample materials, or download my [CV](/assets/pdf/Leeder_CV.pdf).
+Along with my research and scholarly work, I am the instructor of record for **SOCI 1101: Introduction to Sociology** at Georgia State in **Fall 2026 and Spring 2027**, and I have served as a teaching assistant for nine sociology courses, including two graduate courses this fall. My classes center on active learning and on real-world cases, especially from right here in Atlanta, so that students can apply sociological concepts to the institutions that shape their own lives. Visit my [teaching](/teaching/) page for my teaching philosophy, syllabi, and sample materials, or download my [CV](/assets/pdf/Leeder_CV.pdf).
 
 <div class="row mt-3">
   <div class="col-sm-6 mb-3">

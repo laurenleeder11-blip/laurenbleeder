@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research/
-title: research
+title: Research
 description: Reproductive governance, spatial inequality, and disability, housing, and health.
 nav: true
 nav_order: 2
@@ -13,10 +13,8 @@ nav_order: 2
   <a href="https://www.linkedin.com/in/laurenleeder/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="/publications/"><i class="fa-solid fa-book"></i> Publications</a>
-  <!-- Google Scholar: once you have your profile URL, paste this in above, replacing the URL:
   &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>
-  -->
+  <a href="https://scholar.google.com/citations?user=Jfutkz0AAAAJ" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>
 </p>
 
 ## Reproductive Governance
